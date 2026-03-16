@@ -1,0 +1,127 @@
+body{
+    background:#050505;
+    font-family: 'Cairo', sans-serif;
+    color:white;
+}
+
+.article{
+    padding:80px 0;
+    background:#050505;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    gap:40px;
+}
+
+
+/* SIDEBAR */
+
+.sidebar{
+    width:280px;
+}
+
+.toc{
+    background:#0d0d0d;
+    border:1px solid #222;
+    border-radius:14px;
+    padding:20px;
+}
+
+.toc-title{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:15px;
+    font-weight:600;
+}
+
+.toc ul{
+    list-style:none;
+    padding:0;
+}
+
+.toc li{
+    display:flex;
+    justify-content:space-between;
+    padding:10px 0;
+    border-bottom:1px solid #1a1a1a;
+    font-size:14px;
+}
+
+.num{
+    background:#1c1c1c;
+    padding:3px 8px;
+    border-radius:6px;
+}
+
+
+/* INFO CARDS */
+
+.info-cards{
+    margin-top:20px;
+    display:flex;
+    gap:15px;
+}
+
+.info-card{
+    flex:1;
+    background:#0d0d0d;
+    border:1px solid #222;
+    border-radius:14px;
+    padding:20px;
+    text-align:center;
+}
+
+.info-card .icon{
+    color:#ff7a00;
+    font-size:20px;
+    margin-bottom:10px;
+}
+
+.info-card p{
+    color:#888;
+    font-size:13px;
+}
+
+
+/* CONTENT */
+
+.content{
+    flex:1;
+}
+
+.quote{
+    background:#1a0e05;
+    border:1px solid #ff7a00;
+    padding:20px;
+    border-radius:12px;
+    margin-bottom:30px;
+}
+
+.intro{
+    color:#ccc;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+h2{
+    font-size:26px;
+    margin:30px 0 10px;
+    display:flex;
+    align-items:center;
+    gap:10px;
+}
+
+.cam{
+    color:#ff7a00;
+    font-size:22px;
+}
+
+p{
+    color:#bdbdbd;
+    line-height:1.8;
+}

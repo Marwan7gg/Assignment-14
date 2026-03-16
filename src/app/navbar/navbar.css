@@ -1,0 +1,45 @@
+.footerbg{
+    background-color: #161616;
+}
+
+.Ispan1{
+    font-size: 25px;
+    font-weight: 500;
+    color: white;
+}
+
+.Ispan2{
+    font-size: 15px;
+    font-weight: 200;
+    color: #e27806;
+}
+
+.footbtn{
+    background-color: #F06210;
+    font-size: 18px;
+    font-weight: 500;
+    color: white;
+    border-radius: 25px;
+    width: 8rem;
+    height: 3.5rem;
+}
+
+.pages{
+    font-size: 18px;
+    font-weight: 500;
+    color: #4e4747;
+    border-radius: 25px;
+    width: 5rem;
+    height: 3rem;
+}
+
+.pages:hover{
+    background-color: #F06210;
+    width: 5rem;
+    height: 3.5rem;
+    color: white;
+}
+
+/* .Active-link{
+
+} */
